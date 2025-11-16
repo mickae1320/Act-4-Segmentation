@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Segmentation and Targeting Guide</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font family -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .nav-button {
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .nav-button.active {
+            background-color: #10b981; /* Emerald 500 */
+            color: white;
+            box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.5), 0 4px 6px -4px rgba(16, 185, 129, 0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 sm:p-8">
+
+    <div id="app" class="max-w-6xl mx-auto bg-white rounded-xl shadow-2xl overflow-hidden">
+        <!-- Header and Navigation -->
+        <header class="p-4 sm:p-6 bg-indigo-700 text-white shadow-lg">
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Marketing Segmentation</h1>
+        </header>
+
+        <nav class="p-3 sm:p-4 bg-indigo-50 border-b border-indigo-200 sticky top-0 z-10">
+            <div class="flex flex-wrap gap-2 justify-center">
+                <button id="nav-page1" class="nav-button px-3 py-2 sm:px-4 sm:py-2 text-sm font-medium text-gray-700 bg-white rounded-lg hover:bg-indigo-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" data-page="page1">
+                    Marketing Segmentation
+                </button>
+                <button id="nav-page2" class="nav-button px-3 py-2 sm:px-4 sm:py-2 text-sm font-medium text-gray-700 bg-white rounded-lg hover:bg-indigo-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" data-page="page2">
+                    Bases of Marketing Segmentation
+                </button>
+                <button id="nav-page3" class="nav-button px-3 py-2 sm:px-4 sm:py-2 text-sm font-medium text-gray-700 bg-white rounded-lg hover:bg-indigo-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" data-page="page3">
+                    Steps in Market Segmentation
+                </button>
+                <button id="nav-page4" class="nav-button px-3 py-2 sm:px-4 sm:py-2 text-sm font-medium text-gray-700 bg-white rounded-lg hover:bg-indigo-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" data-page="page4">
+                    Targeting Strategies
+                </button>
+            </div>
+        </nav>
+
+        <!-- Content Area -->
+        <main class="p-6 sm:p-10">
+
+            <!-- PAGE 1: Marketing Segmentation (Front Page) -->
+            <section id="page1" class="page-content space-y-6">
+                <h2 class="text-3xl font-bold text-gray-800 border-b pb-2 border-indigo-200">Marketing Segmentation</h2>
+                <div class="bg-indigo-50 border-l-4 border-indigo-500 p-4 rounded-lg shadow-inner">
+                    <p class="text-lg font-semibold text-indigo-700">Definition:</p>
+                    <p class="mt-1 text-gray-700">Marketing Segmentation is the process of dividing a large market, normally consisting of existing and potential customers, into sub-groups of consumers (known as segments) based on shared or similar characteristics. </p>
+                </div>
+                
+                <h3 class="text-2xl font-semibold text-gray-800 pt-4">Importance of Market Segmentation</h3>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 ml-4">
+                    <li>Helps companies identify the right audience.</li>
+                    <li>Improves marketing efficiency.</li>
+                    <li>Allows local product customization.</li>
+                    <li>Builds stronger customer relationships.</li>
+                    <li>Increases profit and competitiveness in local markets.</li>
+                </ul>
+
+                <button onclick="showPage('page2')" class="mt-6 w-full sm:w-auto px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition duration-150 ease-in-out shadow-md">
+                    Explore the 4 Bases of Marketing Segmentation &rarr;
+                </button>
+            </section>
+
+            <!-- PAGE 2: The 4 Basis of Marketing Segmentation -->
+            <section id="page2" class="page-content hidden space-y-8">
+                <h2 class="text-3xl font-bold text-gray-800 border-b pb-2 border-emerald-500">The 4 Bases of Marketing Segmentation</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Geographic -->
+                    <div class="bg-white border-t-4 border-red-500 rounded-lg p-6 shadow-xl hover:shadow-2xl transition duration-300">
+                        <h3 class="text-xl font-bold text-red-700 mb-2">1. Geographic Segmentation</h3>
+                        <p class="text-gray-600">Dividing the market based on location. This is crucial as local preferences, climate, and population density affect needs.</p>
+                        <ul class="mt-3 text-sm text-gray-500 space-y-1">
+                            <li><span class="font-semibold">Variables:</span> Region, City Size, Density, Climate.</li>
+                            <li><span class="font-semibold">Example:</span> San Miguel Beer: Distribution strategies differ between Luzon, Visayas, and Mindanao, ensuring availability even in remote sari-sari stores.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Demographic -->
+                    <div class="bg-white border-t-4 border-blue-500 rounded-lg p-6 shadow-xl hover:shadow-2xl transition duration-300">
+                        <h3 class="text-xl font-bold text-blue-700 mb-2">2. Demographic Segmentation</h3>
+                        <p class="text-gray-600">Dividing the market based on easily quantifiable, human population characteristics.</p>
+                        <ul class="mt-3 text-sm text-gray-500 space-y-1">
+                            <li><span class="font-semibold">Variables:</span> Age, Gender, Income, Education, Family Size, Occupation.</li>
+                            <li><span class="font-semibold">Example:</span> PhilHealth: Segments by income and employment status, offering different contribution rates for employed, self-employed, and indigent members.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Psychographic -->
+                    <div class="bg-white border-t-4 border-yellow-500 rounded-lg p-6 shadow-xl hover:shadow-2xl transition duration-300">
+                        <h3 class="text-xl font-bold text-yellow-700 mb-2">3. Psychographic Segmentation</h3>
+                        <p class="text-gray-600">Dividing the market based on how people think and what they aspire to. It deals with mental and emotional factors.</p>
+                        <ul class="mt-3 text-sm text-gray-500 space-y-1">
+                            <li><span class="font-semibold">Variables:</span> Personality, Attitudes, Interests.</li>
+                            <li><span class="font-semibold">Example:</span> BTS x Smart Communications Campaign: Smart tapped into the Filipino ARMY fandom, appealing to values of connectivity, inspiration, and global pop culture.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Behavioral -->
+                    <div class="bg-white border-t-4 border-purple-500 rounded-lg p-6 shadow-xl hover:shadow-2xl transition duration-300">
+                        <h3 class="text-xl font-bold text-purple-700 mb-2">4. Behavioral Segmentation</h3>
+                        <p class="text-gray-600">Dividing the market based on consumer knowledge, attitudes, uses of a product, or responses to a product.</p>
+                        <ul class="mt-3 text-sm text-gray-500 space-y-1">
+                            <li><span class="font-semibold">Variables:</span> Usage Rate, Loyalty Status, Benefits Sought, Occasions.</li>
+                            <li><span class="font-semibold">Example:</span> Cebu Pacific: Promotes piso fare sales to price-sensitive travelers, while offering premium add-ons (extra baggage, seat selection) to frequent flyers..</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <button onclick="showPage('page3')" class="mt-6 w-full sm:w-auto px-6 py-3 bg-emerald-600 text-white font-semibold rounded-lg hover:bg-emerald-700 transition duration-150 ease-in-out shadow-md">
+                    View the steps in Market Segmentation  &rarr;
+                </button>
+            </section>
+
+            <!-- PAGE 3: Steps in Marketing Segmentation -->
+            <section id="page3" class="page-content hidden space-y-8">
+                <h2 class="text-3xl font-bold text-gray-800 border-b pb-2 border-blue-500"> The 6 Steps in Market Segmentation</h2>
+                <div class="space-y-6">
+                    
+                    <!-- Step 1 -->
+                    <div class="flex items-start space-x-4 p-4 bg-blue-50 rounded-lg shadow-md">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-blue-500 text-white text-xl font-bold rounded-full">1</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Identify Market needs</h3>
+                            <p class="text-gray-600">Start by understanding what the consumers want.</p>
+                            <li><span class="font-semibold">Example:</span> Jollibee recognizes the Filipino preference for sweet-style spaghetti and family-oriented dining.</li>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="flex items-start space-x-4 p-4 bg-blue-100 rounded-lg shadow-md">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-blue-600 text-white text-xl font-bold rounded-full">2</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Group Customers Based on Similarities</h3>
+                            <p class="text-gray-600">Consumers are grouped by demographics, geography, psychographics, or behavior.</p>
+                            <li><span class="font-semibold">Example:</span> Cebu Pacific groups travelers into budget leisure travelers, business travelers, and OFWs (Overseas Filipino Workers).</li>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex items-start space-x-4 p-4 bg-blue-50 rounded-lg shadow-md">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-blue-700 text-white text-xl font-bold rounded-full">3</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Develop a Profile for Each Segment</h3>
+                            <p class="text-gray-600">Build detailed descriptions of each group’s lifestyle, habits, and preferences.</p>
+                            <li><span class="font-semibold">Example:</span> Family Diners (Jollibee): Parents with kids, value affordability, fun mascots, and kid-friendly menus.</li>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flex items-start space-x-4 p-4 bg-blue-100 rounded-lg shadow-md">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-blue-800 text-white text-xl font-bold rounded-full">4</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Evaluate Segment Potential</h3>
+                            <p class="text-gray-600">Assess which segments are large, profitable, and accessible.</p>
+                            <li><span class="font-semibold">Example:</span> Lazada evaluates whether flash sale bargain hunters or loyal repeat buyers generate more revenue.</li>
+                        </div>
+                    </div>
+
+                     <!-- Step 5 -->
+                    <div class="flex items-start space-x-4 p-4 bg-blue-100 rounded-lg shadow-md">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-blue-800 text-white text-xl font-bold rounded-full">5</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Choose the Most Profitable Segment</h3>
+                            <p class="text-gray-600">Select the segment that offers the best return.</p>
+                            <li><span class="font-semibold">Example:</span> Grab focuses on heavy daily commuters in Metro Manila because they use the app frequently and generate consistent revenue.</li>
+                        </div>
+                    </div>
+
+                     <!-- Step 6 -->
+                    <div class="flex items-start space-x-4 p-4 bg-blue-100 rounded-lg shadow-md">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-blue-800 text-white text-xl font-bold rounded-full">6</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800">Create a Marketing Mix (4Ps) Suited to That Group</h3>
+                            <p class="text-gray-600">Tailor Product, Price, Place, Promotion to the chosen segment.</p>
+                            <li><span class="font-semibold">Example:</span> Jollibee (Family Diners)</li>
+                            <li><span class="font-semibold">Product:</span> Kid-friendly meals (Jolly Spaghetti, Chickenjoy)</li>
+                            <li><span class="font-semibold">Price:</span> Affordable combo meals for families</li>
+                            <li><span class="font-semibold">Place:</span> Accessible branches near schools, malls, and communities</li>
+                            <li><span class="font-semibold">Promotion:</span> Family-centered ads with mascots and emotional storytelling</li>
+                        </div>
+                    </div>
+                </div>
+                
+                <button onclick="showPage('page4')" class="mt-6 w-full sm:w-auto px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition duration-150 ease-in-out shadow-md">
+                    Discover Targeting Strategies &rarr;
+                </button>
+            </section>
+
+            <!-- PAGE 4: Targeting Strategies -->
+            <section id="page4" class="page-content hidden space-y-8">
+                <h2 class="text-3xl font-bold text-gray-800 border-b pb-2 border-yellow-500">The 4 Targeting Strategies</h2>
+                <p class="text-lg text-gray-600">After segmenting the market, businesses must decide which groups to serve. Targeting strategies guide how companies focus their marketing efforts</p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    
+                    <!-- Undifferentiated Marketing (Mass) -->
+                    <div class="bg-white border-b-4 border-red-400 rounded-lg p-6 shadow-xl space-y-2">
+                        <h3 class="text-xl font-bold text-red-700">Undifferentiated Marketing (Mass)</h3>
+                        <p class="text-gray-500 text-sm italic">One offer for all; mass marketing approach.</p>
+                        <p class="text-gray-700">A firm ignores market segment differences and targets the whole market with one offer. Focuses on common needs rather than differences.</p>
+                        <p class="text-xs font-semibold text-red-500">Example: Puregold – Offers bulk grocery items at low prices, appealing to all household types.</p>
+                    </div>
+
+                    <!-- Differentiated Marketing (Segmented) -->
+                    <div class="bg-white border-b-4 border-green-400 rounded-lg p-6 shadow-xl space-y-2">
+                        <h3 class="text-xl font-bold text-green-700">Differentiated Marketing (Segmented)</h3>
+                        <p class="text-gray-500 text-sm italic">Targets several market segments with separate offers for each.</p>
+                        <p class="text-gray-700">Aims to achieve higher sales and a stronger position within each market segment. Increases costs but potentially increases total sales.</p>
+                        <p class="text-xs font-semibold text-green-500">Example: Robinsons Malls – Robinsons Magnolia (upscale) vs. Robinsons Galleria (mid-market) vs. Robinsons Town Mall (community-focused).</p>
+                    </div>
+
+                    <!-- Concentrated Marketing(Niche) -->
+                    <div class="bg-white border-b-4 border-purple-400 rounded-lg p-6 shadow-xl space-y-2">
+                        <h3 class="text-xl font-bold text-purple-700">Concentrated Marketing (Niche)</h3>
+                        <p class="text-gray-500 text-sm italic">Targets a large share of one or a few smaller segments (niches).</p>
+                        <p class="text-gray-700">Ideal for smaller companies with limited resources. The firm gains deep knowledge of the niche's needs and achieves a strong market position.</p>
+                        <p class="text-xs font-semibold text-purple-500">Example: Potato Corner – Specializes in flavored fries, targeting snack-loving youth and mall-goers.</p>
+                    </div>
+
+                    <!-- Micromarketing (Local/Individual) -->
+                    <div class="bg-white border-b-4 border-indigo-400 rounded-lg p-6 shadow-xl space-y-2">
+                        <h3 class="text-xl font-bold text-indigo-700">Micromarketing (Local/Individual)</h3>
+                        <p class="text-gray-500 text-sm italic">Highly personalized, tailored to individuals or small groups</p>
+                        <p class="text-gray-700">Includes local marketing (cities, neighborhoods) and individual marketing (one-to-one marketing). Highest degree of customization.</p>
+                        <p class="text-xs font-semibold text-indigo-500">Example: Shopee & Lazada – Personalized product recommendations based on browsing and purchase history.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="p-4 sm:p-6 bg-gray-800 text-white text-center text-sm rounded-b-xl">
+            Marketing Segmentation Guide & Copy; 2025 | Interactive Learning Module  | Micah Kae T. Beraquit
+        </footer>
+    </div>
+
+    <!-- JavaScript for Page Switching and Firebase Setup -->
+    <script type="module">
+        // Global variables for Firebase setup (mandatory, even if not used for data storage here)
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : {};
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : undefined;
+
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Firebase Initialization
+        let app;
+        let db;
+        let auth;
+        let userId = 'loading'; // State to hold user ID
+
+        if (Object.keys(firebaseConfig).length > 0) {
+            try {
+                // Set Firestore logging for visibility
+                setLogLevel('Debug');
+                
+                app = initializeApp(firebaseConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+
+                // Sign in with custom token or anonymously
+                onAuthStateChanged(auth, (user) => {
+                    if (user) {
+                        userId = user.uid;
+                        console.log("Firebase Auth Ready. User ID:", userId);
+                    } else {
+                        // Attempt initial sign-in
+                        const signIn = async () => {
+                            if (initialAuthToken) {
+                                await signInWithCustomToken(auth, initialAuthToken);
+                            } else {
+                                await signInAnonymously(auth);
+                            }
+                        };
+                        signIn().catch(error => {
+                            console.error("Firebase sign-in failed:", error);
+                        });
+                    }
+                });
+
+            } catch (error) {
+                console.error("Firebase initialization failed:", error);
+            }
+        } else {
+            console.log("Firebase config not available. Running in standalone mode.");
+        }
+
+
+        // --- Page Switching Logic ---
+        
+        // Initial page state
+        let currentPage = 'page1'; 
+
+        const contentSections = document.querySelectorAll('.page-content');
+        const navButtons = document.querySelectorAll('.nav-button');
+
+        /**
+         * Switches the active page content and updates navigation styles.
+         * @param {string} pageId - The ID of the page to show (e.g., 'page1', 'page2').
+         */
+        window.showPage = (pageId) => {
+            if (currentPage === pageId) return;
+
+            // 1. Hide all sections and remove 'active' class from all buttons
+            contentSections.forEach(section => {
+                section.classList.add('hidden');
+                section.classList.remove('animate-fade-in');
+            });
+            navButtons.forEach(button => {
+                button.classList.remove('active', 'bg-emerald-500', 'text-white');
+                button.classList.add('bg-white', 'text-gray-700');
+            });
+
+            // 2. Show the new section and add 'active' class to the corresponding button
+            const targetSection = document.getElementById(pageId);
+            const targetButton = document.querySelector(`[data-page="${pageId}"]`);
+
+            if (targetSection && targetButton) {
+                targetSection.classList.remove('hidden');
+                // Optional: Add a simple fade-in animation
+                // Note: Tailwind utility classes for animation usually require more setup,
+                // so we rely on the instant visibility change.
+                
+                targetButton.classList.add('active', 'bg-emerald-500', 'text-white');
+                targetButton.classList.remove('bg-white', 'text-gray-700', 'hover:bg-indigo-100');
+                
+                currentPage = pageId;
+                window.scrollTo({ top: 0, behavior: 'smooth' }); // Scroll to top on page change
+            } else {
+                console.error("Attempted to switch to an invalid page ID:", pageId);
+            }
+        };
+
+        // Add click listeners to navigation buttons
+        navButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const pageId = button.getAttribute('data-page');
+                showPage(pageId);
+            });
+        });
+
+        // Initialize the app by showing the first page
+        window.onload = () => {
+            showPage(currentPage);
+        };
+    </script>
+</body>
+</html>
